@@ -1,0 +1,122 @@
+/**
+ * Charcoal Theme
+ * Bold, confident charcoal - modern and powerful
+ * Perfect for design agencies, tech startups, and bold brands
+ */
+
+:root {
+  /* Primary Colors - Charcoal */
+  --primary-color: #374151;
+  --primary-dark: #1f2937;
+  --primary-light: #6b7280;
+
+  /* Gradient - Bold Charcoal Gradient */
+  --gradient-start: #4b5563;
+  --gradient-end: #111827;
+  --gradient-primary: linear-gradient(135deg, var(--gradient-start) 0%, var(--gradient-end) 100%);
+
+  /* Text Colors */
+  --text-primary: #111827;
+  --text-secondary: #374151;
+  --text-tertiary: #6b7280;
+  --text-light: #ffffff;
+
+  /* Background Colors */
+  --bg-primary: #ffffff;
+  --bg-secondary: #f9fafb;
+  --bg-tertiary: #f3f4f6;
+  --bg-hover: #e5e7eb;
+
+  /* Border Colors */
+  --border-color: #e5e7eb;
+  --border-hover: #d1d5db;
+  --border-focus: var(--primary-color);
+
+  /* Button Colors */
+  --btn-primary-bg: var(--gradient-primary);
+  --btn-primary-text: #ffffff;
+  --btn-secondary-bg: #f3f4f6;
+  --btn-secondary-text: #111827;
+  --btn-hover-shadow: rgba(55, 65, 81, 0.3);
+
+  /* Status Colors */
+  --success-bg: #dcfce7;
+  --success-text: #166534;
+  --success-border: #86efac;
+
+  --error-bg: #fee2e2;
+  --error-text: #991b1b;
+  --error-border: #fca5a5;
+
+  --warning-bg: #fef3c7;
+  --warning-text: #92400e;
+  --warning-border: #fcd34d;
+
+  --info-bg: #e5e7eb;
+  --info-text: #111827;
+  --info-border: #d1d5db;
+
+  /* Shadow */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+
+  /* Input Focus */
+  --focus-ring: 0 0 0 3px rgba(55, 65, 81, 0.1);
+
+  /* Avatar Colors */
+  --avatar-bg: var(--gradient-primary);
+  --avatar-text: #ffffff;
+}
+
+body {
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+}
+
+.landing {
+  background: var(--gradient-primary);
+}
+
+.btn-primary, .btn-signup {
+  background: var(--btn-primary-bg);
+  color: var(--btn-primary-text);
+}
+
+.btn-primary:hover, .btn-signup:hover {
+  box-shadow: 0 8px 20px var(--btn-hover-shadow);
+}
+
+.btn-secondary {
+  background: var(--btn-secondary-bg);
+  color: var(--btn-secondary-text);
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: var(--border-focus);
+  box-shadow: var(--focus-ring);
+}
+
+a {
+  color: var(--primary-color);
+}
+
+a:hover {
+  color: var(--primary-dark);
+}
+
+.strength-weak {
+  background: var(--error-bg);
+  color: var(--error-text);
+}
+
+.strength-medium {
+  background: var(--warning-bg);
+  color: var(--warning-text);
+}
+
+.strength-strong {
+  background: var(--success-bg);
+  color: var(--success-text);
+}

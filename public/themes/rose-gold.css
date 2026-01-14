@@ -1,0 +1,125 @@
+/**
+ * Rose Gold Theme
+ * Elegant, sophisticated rose gold theme
+ */
+
+:root {
+  /* Primary Colors */
+  --primary-color: #e879f9;
+  --primary-dark: #c026d3;
+  --primary-light: #f0abfc;
+
+  /* Gradient */
+  --gradient-start: #ec4899;
+  --gradient-end: #f59e0b;
+  --gradient-primary: linear-gradient(135deg, var(--gradient-start) 0%, var(--gradient-end) 100%);
+
+  /* Text Colors */
+  --text-primary: #3f1f1f;
+  --text-secondary: #78716c;
+  --text-tertiary: #a8a29e;
+  --text-light: #ffffff;
+
+  /* Background Colors */
+  --bg-primary: #ffffff;
+  --bg-secondary: #fdf2f8;
+  --bg-tertiary: #fce7f3;
+  --bg-hover: #fbcfe8;
+
+  /* Border Colors */
+  --border-color: #f9a8d4;
+  --border-hover: #f472b6;
+  --border-focus: var(--primary-color);
+
+  /* Button Colors */
+  --btn-primary-bg: var(--gradient-primary);
+  --btn-primary-text: #ffffff;
+  --btn-secondary-bg: #fce7f3;
+  --btn-secondary-text: #831843;
+  --btn-hover-shadow: rgba(236, 72, 153, 0.4);
+
+  /* Status Colors */
+  --success-bg: #dcfce7;
+  --success-text: #166534;
+  --success-border: #86efac;
+
+  --error-bg: #fee2e2;
+  --error-text: #991b1b;
+  --error-border: #fca5a5;
+
+  --warning-bg: #fef3c7;
+  --warning-text: #92400e;
+  --warning-border: #fcd34d;
+
+  --info-bg: #dbeafe;
+  --info-text: #1e40af;
+  --info-border: #93c5fd;
+
+  /* Shadow */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+
+  /* Input Focus */
+  --focus-ring: 0 0 0 3px rgba(236, 72, 153, 0.1);
+
+  /* Avatar Colors */
+  --avatar-bg: var(--gradient-primary);
+  --avatar-text: #ffffff;
+}
+
+body {
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+}
+
+.landing {
+  background: var(--gradient-primary);
+}
+
+.btn-primary,
+.btn-signup {
+  background: var(--btn-primary-bg);
+  color: var(--btn-primary-text);
+}
+
+.btn-primary:hover,
+.btn-signup:hover {
+  box-shadow: 0 8px 20px var(--btn-hover-shadow);
+}
+
+.btn-secondary {
+  background: var(--btn-secondary-bg);
+  color: var(--btn-secondary-text);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--border-focus);
+  box-shadow: var(--focus-ring);
+}
+
+a {
+  color: var(--primary-color);
+}
+
+a:hover {
+  color: var(--primary-dark);
+}
+
+.strength-weak {
+  background: var(--error-bg);
+  color: var(--error-text);
+}
+
+.strength-medium {
+  background: var(--warning-bg);
+  color: var(--warning-text);
+}
+
+.strength-strong {
+  background: var(--success-bg);
+  color: var(--success-text);
+}

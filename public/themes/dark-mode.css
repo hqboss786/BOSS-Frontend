@@ -1,0 +1,189 @@
+/**
+ * Dark Mode Theme
+ * Sleek dark theme for night owls
+ */
+
+:root {
+  /* Primary Colors */
+  --primary-color: #818cf8;
+  --primary-dark: #6366f1;
+  --primary-light: #a5b4fc;
+
+  /* Gradient */
+  --gradient-start: #6366f1;
+  --gradient-end: #8b5cf6;
+  --gradient-primary: linear-gradient(135deg, var(--gradient-start) 0%, var(--gradient-end) 100%);
+
+  /* Text Colors */
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --text-tertiary: #94a3b8;
+  --text-light: #ffffff;
+
+  /* Background Colors */
+  --bg-primary: #0f172a;
+  --bg-secondary: #1e293b;
+  --bg-tertiary: #334155;
+  --bg-hover: #475569;
+
+  /* Border Colors */
+  --border-color: #334155;
+  --border-hover: #475569;
+  --border-focus: var(--primary-color);
+
+  /* Button Colors */
+  --btn-primary-bg: var(--gradient-primary);
+  --btn-primary-text: #ffffff;
+  --btn-secondary-bg: #334155;
+  --btn-secondary-text: #e2e8f0;
+  --btn-hover-shadow: rgba(129, 140, 248, 0.4);
+
+  /* Status Colors */
+  --success-bg: #064e3b;
+  --success-text: #6ee7b7;
+  --success-border: #047857;
+
+  --error-bg: #7f1d1d;
+  --error-text: #fca5a5;
+  --error-border: #991b1b;
+
+  --warning-bg: #78350f;
+  --warning-text: #fcd34d;
+  --warning-border: #92400e;
+
+  --info-bg: #1e3a8a;
+  --info-text: #93c5fd;
+  --info-border: #1e40af;
+
+  /* Shadow */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.5);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.6);
+
+  /* Input Focus */
+  --focus-ring: 0 0 0 3px rgba(129, 140, 248, 0.2);
+
+  /* Avatar Colors */
+  --avatar-bg: var(--gradient-primary);
+  --avatar-text: #ffffff;
+}
+
+body {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+.landing {
+  background: var(--gradient-primary);
+}
+
+/* Override card backgrounds for dark theme */
+.auth-container,
+.dashboard-container,
+.container {
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+}
+
+.btn-primary,
+.btn-signup {
+  background: var(--btn-primary-bg);
+  color: var(--btn-primary-text);
+}
+
+.btn-primary:hover,
+.btn-signup:hover {
+  box-shadow: 0 8px 20px var(--btn-hover-shadow);
+}
+
+.btn-secondary {
+  background: var(--btn-secondary-bg);
+  color: var(--btn-secondary-text);
+}
+
+/* Input styles for dark mode */
+input,
+select,
+textarea {
+  background: var(--bg-tertiary);
+  color: var(--text-primary);
+  border-color: var(--border-color);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--border-focus);
+  box-shadow: var(--focus-ring);
+  background: var(--bg-hover);
+}
+
+input::placeholder {
+  color: var(--text-tertiary);
+}
+
+/* Links */
+a {
+  color: var(--primary-light);
+}
+
+a:hover {
+  color: var(--primary-color);
+}
+
+/* Labels */
+label {
+  color: var(--text-primary);
+}
+
+/* Form groups */
+.form-group {
+  color: var(--text-primary);
+}
+
+/* Headers */
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text-primary);
+}
+
+/* Subtitles */
+.subtitle,
+.auth-subtitle {
+  color: var(--text-secondary);
+}
+
+/* Error messages */
+.error-message {
+  background: var(--error-bg);
+  color: var(--error-text);
+  border-color: var(--error-border);
+}
+
+.strength-weak {
+  background: var(--error-bg);
+  color: var(--error-text);
+}
+
+.strength-medium {
+  background: var(--warning-bg);
+  color: var(--warning-text);
+}
+
+.strength-strong {
+  background: var(--success-bg);
+  color: var(--success-text);
+}
+
+/* Dashboard cards */
+.dashboard-card,
+.info-box {
+  background: var(--bg-tertiary);
+  border-color: var(--border-color);
+}
+
+/* Header */
+.landing-header {
+  background: rgba(15, 23, 42, 0.9);
+  backdrop-filter: blur(10px);
+}

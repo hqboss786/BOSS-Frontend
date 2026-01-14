@@ -1,0 +1,122 @@
+/**
+ * Teal Theme
+ * Balanced teal - professional and calming
+ * Perfect for healthcare, education, and professional services
+ */
+
+:root {
+  /* Primary Colors - Teal */
+  --primary-color: #14b8a6;
+  --primary-dark: #0f766e;
+  --primary-light: #2dd4bf;
+
+  /* Gradient - Teal Gradient */
+  --gradient-start: #2dd4bf;
+  --gradient-end: #0f766e;
+  --gradient-primary: linear-gradient(135deg, var(--gradient-start) 0%, var(--gradient-end) 100%);
+
+  /* Text Colors */
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-tertiary: #64748b;
+  --text-light: #ffffff;
+
+  /* Background Colors */
+  --bg-primary: #ffffff;
+  --bg-secondary: #f0fdfa;
+  --bg-tertiary: #ccfbf1;
+  --bg-hover: #99f6e4;
+
+  /* Border Colors */
+  --border-color: #ccfbf1;
+  --border-hover: #99f6e4;
+  --border-focus: var(--primary-color);
+
+  /* Button Colors */
+  --btn-primary-bg: var(--gradient-primary);
+  --btn-primary-text: #ffffff;
+  --btn-secondary-bg: #ccfbf1;
+  --btn-secondary-text: #134e4a;
+  --btn-hover-shadow: rgba(20, 184, 166, 0.3);
+
+  /* Status Colors */
+  --success-bg: #dcfce7;
+  --success-text: #166534;
+  --success-border: #86efac;
+
+  --error-bg: #fee2e2;
+  --error-text: #991b1b;
+  --error-border: #fca5a5;
+
+  --warning-bg: #fef3c7;
+  --warning-text: #92400e;
+  --warning-border: #fcd34d;
+
+  --info-bg: #cffafe;
+  --info-text: #134e4a;
+  --info-border: #5eead4;
+
+  /* Shadow */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+
+  /* Input Focus */
+  --focus-ring: 0 0 0 3px rgba(20, 184, 166, 0.1);
+
+  /* Avatar Colors */
+  --avatar-bg: var(--gradient-primary);
+  --avatar-text: #ffffff;
+}
+
+body {
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+}
+
+.landing {
+  background: var(--gradient-primary);
+}
+
+.btn-primary, .btn-signup {
+  background: var(--btn-primary-bg);
+  color: var(--btn-primary-text);
+}
+
+.btn-primary:hover, .btn-signup:hover {
+  box-shadow: 0 8px 20px var(--btn-hover-shadow);
+}
+
+.btn-secondary {
+  background: var(--btn-secondary-bg);
+  color: var(--btn-secondary-text);
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: var(--border-focus);
+  box-shadow: var(--focus-ring);
+}
+
+a {
+  color: var(--primary-color);
+}
+
+a:hover {
+  color: var(--primary-dark);
+}
+
+.strength-weak {
+  background: var(--error-bg);
+  color: var(--error-text);
+}
+
+.strength-medium {
+  background: var(--warning-bg);
+  color: var(--warning-text);
+}
+
+.strength-strong {
+  background: var(--success-bg);
+  color: var(--success-text);
+}

@@ -1,0 +1,131 @@
+/**
+ * Default Purple Theme
+ * Classic BOSS purple gradient theme
+ */
+
+:root {
+  /* Primary Colors */
+  --primary-color: #667eea;
+  --primary-dark: #764ba2;
+  --primary-light: #8b9cff;
+
+  /* Gradient */
+  --gradient-start: #667eea;
+  --gradient-end: #764ba2;
+  --gradient-primary: linear-gradient(135deg, var(--gradient-start) 0%, var(--gradient-end) 100%);
+
+  /* Text Colors */
+  --text-primary: #2d3748;
+  --text-secondary: #718096;
+  --text-tertiary: #a0aec0;
+  --text-light: #ffffff;
+
+  /* Background Colors */
+  --bg-primary: #ffffff;
+  --bg-secondary: #f7fafc;
+  --bg-tertiary: #e2e8f0;
+  --bg-hover: #edf2f7;
+
+  /* Border Colors */
+  --border-color: #e2e8f0;
+  --border-hover: #cbd5e0;
+  --border-focus: var(--primary-color);
+
+  /* Button Colors */
+  --btn-primary-bg: var(--gradient-primary);
+  --btn-primary-text: #ffffff;
+  --btn-secondary-bg: #e2e8f0;
+  --btn-secondary-text: #2d3748;
+  --btn-hover-shadow: rgba(102, 126, 234, 0.4);
+
+  /* Status Colors */
+  --success-bg: #c6f6d5;
+  --success-text: #2f855a;
+  --success-border: #9ae6b4;
+
+  --error-bg: #fed7d7;
+  --error-text: #c53030;
+  --error-border: #fc8181;
+
+  --warning-bg: #feebc8;
+  --warning-text: #c05621;
+  --warning-border: #fbd38d;
+
+  --info-bg: #bee3f8;
+  --info-text: #2c5282;
+  --info-border: #90cdf4;
+
+  /* Shadow */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+
+  /* Input Focus */
+  --focus-ring: 0 0 0 3px rgba(102, 126, 234, 0.1);
+
+  /* Avatar Colors */
+  --avatar-bg: var(--gradient-primary);
+  --avatar-text: #ffffff;
+}
+
+/* Apply theme colors to body */
+body {
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+}
+
+/* Landing page gradient background */
+.landing {
+  background: var(--gradient-primary);
+}
+
+/* Buttons */
+.btn-primary,
+.btn-signup {
+  background: var(--btn-primary-bg);
+  color: var(--btn-primary-text);
+}
+
+.btn-primary:hover,
+.btn-signup:hover {
+  box-shadow: 0 8px 20px var(--btn-hover-shadow);
+}
+
+.btn-secondary {
+  background: var(--btn-secondary-bg);
+  color: var(--btn-secondary-text);
+}
+
+/* Forms */
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--border-focus);
+  box-shadow: var(--focus-ring);
+}
+
+/* Links */
+a {
+  color: var(--primary-color);
+}
+
+a:hover {
+  color: var(--primary-dark);
+}
+
+/* Password strength indicators */
+.strength-weak {
+  background: var(--error-bg);
+  color: var(--error-text);
+}
+
+.strength-medium {
+  background: var(--warning-bg);
+  color: var(--warning-text);
+}
+
+.strength-strong {
+  background: var(--success-bg);
+  color: var(--success-text);
+}
